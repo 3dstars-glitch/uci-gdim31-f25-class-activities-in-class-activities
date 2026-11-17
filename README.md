@@ -61,6 +61,7 @@ Plan For Bat Class: Variables: Speed(int),Player Position,boolen chase Methods (
 
 ### W8
 
+The thing wrong with step 2 was it was using position which is global and not using translate which is local to the item
 
 ## Open-Source Assets
 ### W1
