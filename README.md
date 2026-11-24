@@ -63,6 +63,10 @@ Plan For Bat Class: Variables: Speed(int),Player Position,boolen chase Methods (
 
 The thing wrong with step 2 was it was using position which is global and not using translate which is local to the item
 
+### W9
+
+I worked on the katamari and npc code to get list of the collectibles and navmesh agent to walk away from the player
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
