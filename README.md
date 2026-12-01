@@ -67,6 +67,11 @@ The thing wrong with step 2 was it was using position which is global and not us
 
 I worked on the katamari and npc code to get list of the collectibles and navmesh agent to walk away from the player
 
+### W10
+
+Continued working on the collectible and npc code to prevent the crashing that is occuring whenever a npc contacts a collider.
+<img width="1205" height="892" alt="image" src="https://github.com/user-attachments/assets/895da94c-ba9b-4f00-bcd0-2e0acf83448f" />
+
 ## Open-Source Assets
 ### W1
 - Animals: https://assetstore.unity.com/packages/3d/characters/animals/animals-free-animated-low-poly-3d-models-260727 
